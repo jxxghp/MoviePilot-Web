@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="MoviePilot 客户端隐私政策，适用于 HarmonyOS、Android 和 iOS。MoviePilot Privacy Policy for HarmonyOS, Android and iOS.">
+  <title>MoviePilot 隐私政策 · Privacy Policy</title>
+  <style>
+    :root { --bg:#fff; --fg:#192333; --muted:#536173; --line:#dfe5ef; --accent:#2653be; }
+    @media (prefers-color-scheme:dark) {
+      :root { --bg:#11151d; --fg:#edf1fa; --muted:#acb7cd; --line:#333d4f; --accent:#a6c3ff; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--fg); background:var(--bg); font:1rem/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; overflow-wrap:anywhere; }
+    main { width:min(100%,48rem); margin:auto; padding:0 clamp(1.25rem,5vw,2.5rem) 4rem; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.25rem 0; border-bottom:1px solid var(--line); }
+    header strong { display:flex; align-items:center; gap:.6rem; font-size:1.125rem; letter-spacing:-.02em; }
+    header img { border-radius:22%; }
+    a { color:var(--accent); text-underline-offset:.2em; }
+    a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+    h1,h2 { line-height:1.35; text-wrap:balance; }
+    h1 { margin:2rem 0 .5rem; font-size:clamp(1.75rem,5vw,2.35rem); letter-spacing:-.03em; }
+    h2 { margin:1.9rem 0 .65rem; font-size:1.2rem; }
+    p,ul { margin:.6rem 0; }
+    ul { padding-left:1.3rem; }
+    li { margin:.45rem 0; }
+    .date { color:var(--muted); font-size:.925rem; margin-bottom:1.45rem; }
+    footer { padding-top:1rem; margin-top:2rem; border-top:1px solid var(--line); }
+    #en:not(:target), #en:target + #zh { display:none; }
+    @media print { header a,footer { display:none; } main { width:100%; padding:0; } h2 { break-after:avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <article id="en" lang="en" aria-labelledby="title-en">
+    <header><strong><img src="/logo.svg" width="32" height="32" alt="">MoviePilot</strong><a href="#zh" lang="zh-CN" hreflang="zh-CN">简体中文</a></header>
+    <h1 id="title-en">MoviePilot Privacy Policy</h1>
+    <p class="date">Updated and effective <time datetime="2026-12-24">December 24, 2026</time></p>
+    <p>This policy covers the MoviePilot apps for <strong>HarmonyOS, Android and iOS</strong> and the optional MoviePilot installation statistics and notification relay services. The developer is Chen Chunhua (陈春华). You or your administrator operate the private server you choose to connect to. Its operator manages account permissions, available features and data on that server.</p>
+    <h2>Connecting and signing in</h2>
+    <p>The app uses the server address, account details and authentication information you enter to connect to your chosen service and verify your identity. It keeps sessions separate by server and stores preferences, interface settings and necessary caches locally. Stored tokens or credentials are protected by HUKS-backed encryption on HarmonyOS, Android Keystore-backed encryption on Android, or Keychain on iOS.</p>
+    <p>If you use a passkey or biometrics, the operating system handles verification. The app does not receive your facial or fingerprint templates. Choose a trusted server and use HTTPS where possible.</p>
+    <h2>Browsing, playing and managing media</h2>
+    <p>When you use these features, the app exchanges queries, title identifiers, library listings, follows, playback sessions and progress with your server. This lets you browse information, play authorized media, resume playback and receive reminders. File, workflow and account management send the relevant paths, commands, parameters or account details to that server.</p>
+    <p>You or your administrator manage access to metadata providers such as TMDB, TheTVDB and MusicBrainz on the server. The app requests metadata from your server. Images and playback links may point to other providers. When content loads directly, those providers receive your IP address, request time and the identifier of the requested item.</p>
+    <p>If you use chat, recognition or extensions provided by your server, the server and providers configured by its administrator may process the text, recordings, images or files you submit. Ask your administrator who receives this information and how it is handled before sending it.</p>
+    <h2>Device permissions and system features</h2>
+    <ul>
+      <li><strong>Network and background activity:</strong> Used to connect, check network availability and keep playback or tasks you start running as needed.</li>
+      <li><strong>Camera, microphone, photos and files:</strong> The camera is used to scan codes or take pictures, the microphone to record audio, and the picker to access items you select. You can revoke camera and microphone access in system settings.</li>
+      <li><strong>Notifications, reminders and vibration:</strong> Used for messages and scheduled reminders you enable, and for feedback. You can manage these options in the app or system settings.</li>
+    </ul>
+    <p>Features and permissions vary by platform and version. Declining an optional permission affects only features that need it.</p>
+    <h2>Optional installation statistics</h2>
+    <p>Only when you use an administrator account and your server enables usage sharing does the app send a random installation identifier and app version to the statistics endpoint configured by that server. The default recipient is the MoviePilot statistics service. The identifier distinguishes installations so we can count installations by version. It is not a hardware serial number or fully anonymous data. The payload excludes your account, password, sign-in token, server address and media history.</p>
+    <p>The MoviePilot statistics service stores the installation identifier, latest version and first and most recent report times. These records do not currently expire automatically. Administrators can turn off sharing on the server to stop future reports. This does not erase existing records. Contact us below to request deletion after verification.</p>
+    <h2>Optional notifications and push delivery</h2>
+    <p>When you enable remote notifications and grant permission, the app registers a push token, a separate installation identifier, the app identifier, server address and applicable push environment with your server. The server may forward these details, account association identifiers and messages to a notification relay. Messages may include a title, body, source, navigation path and image references.</p>
+    <ul>
+      <li><strong>HarmonyOS:</strong> Huawei Push Kit delivers alerts. The MoviePilot relay sends Huawei a generic alert, push token, installation and message identifiers, navigation path and other delivery details.</li>
+      <li><strong>Android:</strong> The app can display messages retrieved from your server in the system notification panel. Manage notification channels in system settings.</li>
+      <li><strong>iOS:</strong> Apple Push Notification service (APNs) delivers alerts. Message content may appear on the lock screen depending on your settings.</li>
+    </ul>
+    <p>The MoviePilot relay generally keeps device registrations until they are revoked or confirmed invalid. It does not maintain a permanent history of native notification bodies. If you separately use web notifications, up to 20 messages per device may be cached in full for up to 24 hours each. This limit does not cover push registrations or installation statistics. Turning off system notifications stops alerts from appearing. To remove a remote registration, disable the corresponding push feature in the app or contact your server administrator.</p>
+    <h2>Location, retention and deletion</h2>
+    <p>Network services receive connection information such as your IP address. Your server, image and media providers, notification services and statistics recipients may be in different countries or regions, so data may cross borders. Providers may keep access logs, diagnostics and backups as needed for security, troubleshooting, recovery and applicable obligations. Deleting active records does not immediately erase all backups.</p>
+    <p>You can sign out, remove a saved server or clear caches. These actions and uninstalling the app do not delete your account, media or activity records on an independently operated server. Contact that operator to access, correct or delete server data. Minors should use authorized services and content under a guardian’s supervision.</p>
+    <h2>Contact and changes</h2>
+    <p>For questions about data handling or to request access, correction or deletion of information we process, email <a href="mailto:jxxghp@live.cn">jxxghp@live.cn</a>. We will handle your request after any necessary identity checks. Do not send passwords, tokens or private messages.</p>
+    <p>When these practices change, we will update this page and its effective date and provide any other notices required.</p>
+    <footer><a href="#zh" lang="zh-CN" hreflang="zh-CN">阅读中文版</a></footer>
+  </article>
+  <article id="zh" lang="zh-CN" aria-labelledby="title-zh">
+    <header><strong><img src="/logo.svg" width="32" height="32" alt="">MoviePilot</strong><a href="#en" lang="en" hreflang="en">English</a></header>
+    <h1 id="title-zh">MoviePilot 隐私政策</h1>
+    <p class="date">更新并生效于 <time datetime="2026-12-24">2026 年 12 月 24 日</time></p>
+    <p>本政策适用于 MoviePilot 的 <strong>HarmonyOS、Android 和 iOS</strong> 客户端，以及可选的 MoviePilot 安装统计和通知中转服务。开发者为陈春华。你选择连接的私有服务器由你或其管理员运营，账号权限、可用功能和服务器上的数据由该运营者管理。</p>
+    <h2>连接服务器与登录</h2>
+    <p>你输入的服务器地址、账号和认证信息用于连接指定服务并验证身份。客户端按服务器区分会话，在本机保存连接偏好、界面设置和必要缓存。保存的令牌或凭据由系统安全机制保护：鸿蒙使用 HUKS 保护的加密存储，Android 使用 Android Keystore 保护的加密存储，iOS 使用钥匙串。</p>
+    <p>如使用通行密钥或生物识别，验证由操作系统完成，客户端不获取你的面容或指纹模板。请使用可信的服务器，并优先通过 HTTPS 连接。</p>
+    <h2>浏览、播放与管理媒体</h2>
+    <p>根据你的操作，客户端会与所连接的服务器交换查询内容、作品标识、媒体库目录、关注记录、播放会话和播放进度，用于显示资料、播放有权访问的内容、续播和提醒。使用文件、工作流或账号管理功能时，服务器会收到相应的文件路径、操作指令、参数或账号信息。</p>
+    <p>TMDB、TheTVDB、MusicBrainz 等媒体资料来源的访问授权由你或管理员在服务器端配置。客户端向所连接的服务器查询媒体资料。图片和播放地址可能指向其他服务；直接加载时，相应提供方会收到 IP 地址、请求时间和所请求的资源标识。</p>
+    <p>使用服务器提供的对话、识别或扩展功能时，你提交的文字、录音、图片或文件可能由该服务器及其配置的服务商处理。请先向管理员了解接收方及其处理规则，再决定是否提交。</p>
+    <h2>设备权限和系统功能</h2>
+    <ul>
+      <li><strong>网络和后台运行：</strong>连接服务器、判断网络状态，并在播放或执行你启动的任务时保持必要的后台运行。</li>
+      <li><strong>相机、麦克风、照片和文件：</strong>扫码或拍摄时使用相机，录音时使用麦克风，选择图片或文件时处理你选取的内容。相机或麦克风权限可以在系统设置中撤销。</li>
+      <li><strong>通知、提醒和振动：</strong>用于显示你启用的消息、日程提醒或操作反馈。你可以在应用或系统设置中管理相应选项。</li>
+    </ul>
+    <p>不同平台和版本提供的功能及权限可能不同。拒绝可选权限会影响相应功能，不影响无需该权限的操作。</p>
+    <h2>可选安装统计</h2>
+    <p>仅当你使用管理员账号且所连接的服务器开启了使用统计共享时，客户端才会向该服务器配置的统计接收方发送随机安装标识和应用版本号，用于统计各版本的安装量。默认接收方是 MoviePilot 统计服务。该标识可区分不同安装，不是硬件序列号，也不是完全匿名的数据。统计载荷不含账号、密码、登录令牌、服务器地址或媒体记录。</p>
+    <p>MoviePilot 统计服务保存安装标识、最新版本、首次及最近上报时间。目前没有自动到期机制。管理员可在服务器关闭统计共享，停止后续上报。关闭不会删除既有记录；如需删除，可通过下方邮箱联系我们核验处理。</p>
+    <h2>可选通知与推送</h2>
+    <p>启用远程通知并授权后，客户端向你的服务器登记推送令牌、独立的安装标识、应用标识、服务器入口及适用的推送环境。服务器可将这些数据、账号关联标识和待投递的消息交给通知中转服务。消息可能包括标题、正文、来源、页面路径和图片信息。</p>
+    <ul>
+      <li><strong>HarmonyOS：</strong>通过华为 Push Kit 投递。MoviePilot 中转服务向华为发送通用提示、推送令牌、安装和消息标识及页面路径等投递信息。</li>
+      <li><strong>Android：</strong>客户端可将从所连接服务器获取的消息显示在系统通知栏中。你可以在系统设置中管理通知渠道。</li>
+      <li><strong>iOS：</strong>通过 Apple 推送通知服务（APNs）投递。按通知设置，锁屏上可能显示消息内容。</li>
+    </ul>
+    <p>MoviePilot 通知中转服务通常保留设备登记至解除绑定或确认失效。原生推送中转不建立永久的通知正文历史。若另行使用网页通知，网页通知全文每台设备最多缓存 20 条，每条最长保留 24 小时。这个期限不适用于设备登记或安装统计。关闭系统通知会停止显示；如需解除远程登记，请在应用中关闭对应推送或联系服务器管理员。</p>
+    <h2>存储地点、保留和删除</h2>
+    <p>网络通信会向接收方提供 IP 地址等必要信息。服务器、图片和媒体服务、通知服务及统计接收方可能位于不同国家或地区，相关数据可能跨境处理。各服务可能为安全、排障和恢复保留必要的访问日志、诊断记录及备份，期限依处理目的和适用要求而定。删除业务记录不代表备份会立即清除。</p>
+    <p>你可以退出账号、移除已保存的服务器或清理缓存。这些操作及卸载应用不会删除独立服务器中的账号、媒体或操作记录。请向对应运营者申请查询、更正或删除服务器上的信息。未成年人请在监护人指导下使用获授权的服务和内容。</p>
+    <h2>联系与政策更新</h2>
+    <p>如需了解数据处理方式，或申请查阅、更正、删除由我们处理的信息，请发邮件至 <a href="mailto:jxxghp@live.cn">jxxghp@live.cn</a>。我们会在必要的身份核验后处理。请不要发送密码、令牌或私人消息内容。</p>
+    <p>处理方式变化时，我们会更新本页及生效日期，并按适用要求另行通知你。</p>
+    <footer><a href="#en" lang="en" hreflang="en">Read in English</a></footer>
+  </article>
+</main>
+</body>
+</html>
